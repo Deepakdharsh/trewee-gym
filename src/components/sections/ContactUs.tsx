@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from 'react';
-import { motion } from 'framer-motion';
+import { motion, Variants } from 'framer-motion';
 import { Mail, Phone, MapPin, Clock, Send, MessageCircle } from 'lucide-react';
 
 interface ContactInfo {
@@ -36,7 +36,7 @@ const ContactUs: React.FC = () => {
             detail: process.env.NEXT_PUBLIC_CONTACT_PHONE || "",
             subDetail: "Chat with us instantly",
             // isWhatsApp: true,
-            link: `https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}?text=Hello!%20I'm%20interested%20in%20Trewe%20Fit%20Gym%20%26%20Yoga%20Studio.%20Can%20you%20provide%20membership%20details?`
+            link: `https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}?text=Hello!%20I%20am%20interested%20in%20Trewe%20Fit%20Gym%20%26%20Yoga%20Studio.%20Can%20you%20provide%20membership%20details?`
         },
         {
             icon: <MapPin size={24} className="text-[#E4480B]" />,
@@ -65,16 +65,16 @@ const ContactUs: React.FC = () => {
         });
     };
 
-    const fadeInUp: any = {
+    const fadeInUp: Variants = {
         hidden: { opacity: 0, y: 60 },
         visible: {
             opacity: 1,
             y: 0,
-            transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] }
+            transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] as [number, number, number, number] }
         }
     };
 
-    const staggerContainer: any = {
+    const staggerContainer: Variants = {
         hidden: { opacity: 0 },
         visible: {
             opacity: 1,
@@ -168,7 +168,7 @@ const ContactUs: React.FC = () => {
                         className="bg-[#F9F9F9] p-8 md:p-12  border-2 border-black/5"
                     >
                         <h3 className="text-2xl md:text-3xl font-bold uppercase mb-2">Send us a message</h3>
-                        <p className="text-black/60 mb-8">Fill out the form below and we'll get back to you as soon as possible.</p>
+                        <p className="text-black/60 mb-8">Fill out the form below and we&apos;ll get back to you as soon as possible.</p>
 
                         <form onSubmit={handleSubmit} className="space-y-6">
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

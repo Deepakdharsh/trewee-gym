@@ -3,7 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { Home, Search, Dumbbell, Phone, ArrowLeft } from 'lucide-react';
+import { Home, Dumbbell, Phone, ArrowLeft } from 'lucide-react';
 
 // Note: Metadata must be in a separate file for client components
 // Create a metadata.ts file if needed for static generation
@@ -59,10 +59,10 @@ export default function NotFound() {
                     className="text-center mb-12"
                 >
                     <p className="text-lg md:text-xl text-black/70 uppercase tracking-wider font-semibold mb-4">
-                        Looks like you've wandered off the workout plan
+                        Looks like you&apos;ve wandered off the workout plan
                     </p>
                     <p className="text-sm md:text-base text-black/50 max-w-xl mx-auto">
-                        The page you're looking for doesn't exist or has been moved. Let's get you back on track!
+                        The page you&apos;re looking for doesn&apos;t exist or has been moved. Let&apos;s get you back on track!
                     </p>
                 </motion.div>
 

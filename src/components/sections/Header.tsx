@@ -43,7 +43,7 @@ export default function Navbar() {
 
           {/* Join Button Desktop */}
           <a
-            href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}?text=Hello!%20I'm%20interested%20in%20joining%20Trewe%20Fit%20Gym%20%26%20Yoga%20Studio.%20Can%20you%20provide%20membership%20details?`}
+            href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}?text=Hello!%20I%20am%20interested%20in%20joining%20Trewe%20Fit%20Gym%20%26%20Yoga%20Studio.%20Can%20you%20provide%20membership%20details?`}
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-2 bg-[#E4480B] text-white font-bold shadow hover:scale-105 transition-transform duration-300"
@@ -117,7 +117,7 @@ export default function Navbar() {
 
             {/* Join Button Mobile */}
             <a
-              href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}?text=Hello!%20I'm%20interested%20in%20joining%20Trewe%20Fit%20Gym%20%26%20Yoga%20Studio.%20Can%20you%20provide%20more%20details?`}
+              href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}?text=Hello!%20I%20am%20interested%20in%20joining%20Trewe%20Fit%20Gym%20%26%20Yoga%20Studio.%20Can%20you%20provide%20more%20details?`}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-4 px-8 py-3 bg-[#E4480B] text-white text-base font-bold shadow hover:scale-105 transition-transform duration-300"

@@ -24,9 +24,9 @@ const Footer = () => {
                 Navigation
               </span>
               <ul className="flex flex-col gap-3 sm:gap-4">
-                <li><a href="/" className="nav-link inline-block text-[13px] sm:text-[14px]">Home</a></li>
-                <li><a href="/services" className="nav-link inline-block text-[13px] sm:text-[14px]">Services</a></li>
-                <li><a href="/contact" className="nav-link inline-block text-[13px] sm:text-[14px]">Contact-Us</a></li>
+                <li><Link href="/" className="nav-link inline-block text-[13px] sm:text-[14px]">Home</Link></li>
+                <li><Link href="/services" className="nav-link inline-block text-[13px] sm:text-[14px]">Services</Link></li>
+                <li><Link href="/contact" className="nav-link inline-block text-[13px] sm:text-[14px]">Contact-Us</Link></li>
               </ul>
             </div>
 

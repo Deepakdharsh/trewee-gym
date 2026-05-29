@@ -164,7 +164,7 @@ const HeroImage = () => {
                   backgroundColor: "#c2410c",
                 }}
                 whileTap={{ scale: 0.95 }}
-                href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}?text=Hello!%20I'm%20interested%20in%20joining%20Trewe%20Fit%20Gym%20%26%20Yoga%20Studio.%20Tell%20me%20more!`}
+                href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}?text=Hello!%20I%20am%20interested%20in%20joining%20Trewe%20Fit%20Gym%20%26%20Yoga%20Studio.%20Tell%20me%20more!`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block"

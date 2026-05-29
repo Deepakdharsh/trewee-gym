@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
-import { motion } from 'framer-motion';
+import { motion, Variants } from 'framer-motion';
 import { Dumbbell, Users, Zap } from 'lucide-react';
 
 const SplitText = ({ children, className }: { children: string, className?: string }) => {
@@ -18,7 +18,7 @@ const SplitText = ({ children, className }: { children: string, className?: stri
             viewport={{ once: true, margin: "-50px" }}
             transition={{
               duration: 1.2,
-              ease: [0.16, 1, 0.3, 1] as any, // OutExpo
+              ease: [0.16, 1, 0.3, 1] as [number, number, number, number],
               delay: i * 0.08
             }}
             className="inline-block"
@@ -32,12 +32,12 @@ const SplitText = ({ children, className }: { children: string, className?: stri
 };
 
 const MissionSection: React.FC = () => {
-  const itemVariants: any = {
+  const itemVariants: Variants = {
     hidden: { y: 60, opacity: 0 },
     visible: {
       y: 0,
       opacity: 1,
-      transition: { duration: 1.2, ease: [0.16, 1, 0.3, 1] }
+      transition: { duration: 1.2, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }
     }
   };
 
@@ -67,7 +67,7 @@ const MissionSection: React.FC = () => {
                 to help people build stronger bodies, healthier minds, and more confident lives.
               </p>
               <p className="text-[14px] sm:text-[15px] md:text-[16px] leading-[1.7] text-black/60 font-medium mb-10 sm:mb-12">
-                We believe fitness is not about quick fixes or temporary motivation—it's about creating sustainable habits that last a lifetime.
+                We believe fitness is not about quick fixes or temporary motivation— it&apos;s about creating sustainable habits that last a lifetime.
                 Every workout, every program, and every interaction is designed to move our members closer to their goals, one step at a time.
               </p>
 
@@ -99,7 +99,7 @@ const MissionSection: React.FC = () => {
               >
                 <Image
                   src="/gettyimages-3238896-612x612.jpg"
-                  alt="Climber on a bouldering wall showing the gym's vibrant culture"
+                  alt="Climber on a bouldering wall showing the gym&apos;s vibrant culture"
                   fill
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 60vw"
@@ -135,7 +135,7 @@ const MissionSection: React.FC = () => {
               transition={{
                 duration: 1.5,
                 delay: idx * 0.15,
-                ease: [0.16, 1, 0.3, 1] as any
+                ease: [0.16, 1, 0.3, 1] as [number, number, number, number]
               }}
               className="col-span-12 md:col-span-4 group relative overflow-hidden p-8 sm:p-10 md:p-12 border-b md:border-b-0 md:border-r border-black/10 last:border-r-0 hover:bg-black/70 transition-colors duration-700 ease-in-out"
             >

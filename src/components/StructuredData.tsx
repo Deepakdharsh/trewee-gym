@@ -108,7 +108,7 @@ export default function StructuredData() {
             id="structured-data"
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
-            strategy="beforeInteractive"
+            strategy="afterInteractive"
         />
     );
 }

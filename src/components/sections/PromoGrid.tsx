@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
-import { motion } from 'framer-motion';
+import { motion, Variants } from 'framer-motion';
 
 const PromoGrid: React.FC = () => {
   const images = [
@@ -13,12 +13,12 @@ const PromoGrid: React.FC = () => {
     "/istockphoto-1307360297-612x612.webp",
   ];
 
-  const fadeInUp: any = {
+  const fadeInUp: Variants = {
     hidden: { opacity: 0, y: 40 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } }
+    visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] as [number, number, number, number] } }
   };
 
-  const staggerContainer: any = {
+  const staggerContainer: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
@@ -45,7 +45,7 @@ const PromoGrid: React.FC = () => {
               PUSH YOUR LIMITS <br className="hidden sm:block" /> EVERY DAY
             </motion.h2>
             <motion.p variants={fadeInUp} className="text-sm sm:text-base md:text-[18px] font-medium leading-relaxed text-black/60 max-w-xl">
-              Train in a high-performance environment built to help you get stronger, faster, and better—no matter where you're starting from.
+              Train in a high-performance environment built to help you get stronger, faster, and better—no matter where you&apos;re starting from.
             </motion.p>
           </div>
 

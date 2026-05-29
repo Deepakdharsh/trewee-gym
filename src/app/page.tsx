@@ -5,8 +5,6 @@ import FeaturesGrid from "@/components/sections/features-grid";
 import MissionSection from "@/components/sections/mission";
 import GymFeatures from "@/components/sections/gym-features";
 import PromoGrid from "@/components/sections/PromoGrid";
-import Classes from "@/components/sections/Classes";
-import Rates from "@/components/sections/Rates";
 import Footer from "@/components/sections/Footer";
 import type { Metadata } from "next";
 

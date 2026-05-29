@@ -15,11 +15,11 @@ const QuoteSection = () => {
           className="max-w-4xl mx-auto text-center"
         >
           <div className="mb-6 md:mb-8">
-            <span className="text-[#E4480B] text-[40px] md:text-[48px] lg:text-[64px] leading-none">"</span>
+            <span className="text-[#E4480B] text-[40px] md:text-[48px] lg:text-[64px] leading-none">“</span>
           </div>
 
           <h2 className="text-[24px] md:text-[32px] lg:text-[42px] font-[900] leading-[1.2] text-[#000000] uppercase tracking-tight mb-6 md:mb-8">
-            Your body can stand almost anything. It's your mind that you have to convince.
+            Your body can stand almost anything. It&apos;s your mind that you have to convince.
           </h2>
 
           <div className="w-12 md:w-16 h-1 bg-[#E4480B] mx-auto mb-4 md:mb-6"></div>
