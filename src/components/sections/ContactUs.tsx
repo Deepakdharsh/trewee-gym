@@ -36,18 +36,19 @@ const ContactUs: React.FC = () => {
             detail: process.env.NEXT_PUBLIC_CONTACT_PHONE || "",
             subDetail: "Chat with us instantly",
             // isWhatsApp: true,
-            link: `https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}?text=Hello!%20I'm%20interested%20in%20joining%20FITNESS%20STUDIO%20Koorachundu.`
+            link: `https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}?text=Hello!%20I'm%20interested%20in%20Trewe%20Fit%20Gym%20%26%20Yoga%20Studio.%20Can%20you%20provide%20membership%20details?`
         },
         {
             icon: <MapPin size={24} className="text-[#E4480B]" />,
             title: "Location",
-            detail: "Koorachundu, Kerala 673527",
-            subDetail: "FITNESS STUDIO"
+            detail: "Nanaminda 14 - Valavu, Balussery",
+            subDetail: "Kozhikode, Kerala 673613"
         },
         {
             icon: <Clock size={24} className="text-[#E4480B]" />,
             title: "Hours",
-            detail: "Mon-Sat: 6am - 10am and 5pm - 10pm"
+            detail: "Daily: 6am - 11pm",
+            subDetail: "6 days a week"
         }
     ];
 
@@ -287,12 +288,12 @@ const ContactUs: React.FC = () => {
                 >
                     <div className="mb-8">
                         <h3 className="text-2xl md:text-3xl font-bold uppercase mb-2">Find Us</h3>
-                        <p className="text-black/60">Visit our location in Koorachundu, Kerala</p>
+                        <p className="text-black/60">Visit Trewe Fit Gym & Yoga Studio at Nanaminda 14, Balussery, Kozhikode</p>
                     </div>
 
                     <div className="relative w-full h-[400px] md:h-[500px]  overflow-hidden border-2 border-black/10 hover:border-[#E4480B] transition-all duration-300">
                         <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3914.0842827385744!2d75.8413626!3d11.5385625!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba6650001320b4d%3A0x9f2a7d5bc6d5fb41!2sFITNESS%20STUDIO%20Koorachundu!5e0!3m2!1sen!2sin!4v1738138675000!5m2!1sen!2sin"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3913.8427652915936!2d75.8303586!3d11.4355646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba6672ba4f8be5f:0x8e097369f26e75c!2sTreewe%20Fit%20Gym%20%26%20Yoga%20Studio!5e0!3m2!1sen!2sin!4v1738140000000!5m2!1sen!2sin"
                             width="100%"
                             height="100%"
                             style={{ border: 0 }}
@@ -310,11 +311,12 @@ const ContactUs: React.FC = () => {
                                 <MapPin size={20} className="text-[#E4480B]" />
                                 Main Location
                             </h4>
-                            <p className="text-black/80 mb-2 font-semibold">FITNESS STUDIO Koorachundu</p>
-                            <p className="text-black/80 mb-2">Balussery Rd, Koorachunde</p>
-                            <p className="text-black/80 mb-4">Kanthalad, Kerala 673527</p>
+                            <p className="text-black/80 mb-2 font-semibold">Trewe Fit Gym & Yoga Studio</p>
+                            <p className="text-black/80 mb-2">Nanaminda 14 - Valavu</p>
+                            <p className="text-black/80 mb-2">Balussery, Kozhikode</p>
+                            <p className="text-black/80 mb-4">Kerala 673613</p>
                             <a
-                                href="https://www.google.com/maps/place/FITNESS+STUDIO+Koorachundu/@11.5385625,75.8413626,17z/data=!3m1!4b1!4m6!3m5!1s0x3ba6650001320b4d:0x9f2a7d5bc6d5fb41!8m2!3d11.5385625!4d75.8439375!16s%2Fg%2F11xmm2n9z_?entry=ttu&g_ep=EgoyMDI2MDEyNi4wIKXMDSoASAFQAw%3D%3D"
+                                href="https://www.google.com/maps/place/Trewe+Fit+Gym+%26+Yoga+Studio/@11.4355646,75.8327136,18z/data=!4m6!3m5!1s0x3ba6672ba4f8be5f:0x8e097369f26e75c!8m2!3d11.4355646!4d75.8350954!16s%2Fg%2F11tn_kx1b9?entry=ttu"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-flex items-center gap-2 text-[#E4480B] font-bold uppercase text-sm hover:underline"
@@ -331,11 +333,11 @@ const ContactUs: React.FC = () => {
                                 </p>
                                 <p className="flex items-start gap-2">
                                     <Mail size={16} className="text-[#E4480B] mt-1" />
-                                    <span>info@fitnessstudio.com</span>
+                                    <span>contact@trewefitgym.com</span>
                                 </p>
                                 <p className="flex items-start gap-2">
                                     <Clock size={16} className="text-[#E4480B] mt-1" />
-                                    <span>Mon-Sat: 6am - 10am and 5pm - 10pm</span>
+                                    <span>Daily: 6am - 11pm</span>
                                 </p>
                             </div>
                         </div>

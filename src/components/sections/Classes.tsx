@@ -28,12 +28,7 @@ const classesData = [
     description: "Train using bodyweight exercises to improve strength, control, and mobility.",
     image: "/pexels-tima-miroshnichenko-6389082.jpg",
     alt: "Person performing calisthenics exercises like pull-ups"
-  },{
-    title: "BOXING",
-    description: "Learn boxing techniques, improve endurance, and build confidence through training sessions.",
-    image: "/pexels-tima-miroshnichenko-5750819.jpg",
-    alt: "Person training with boxing gloves and punching bag"
-  }
+  },
 ];
 
 const Classes = () => {
@@ -92,7 +87,7 @@ const Classes = () => {
                 <motion.div
                   whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.8 }}
-                  className="w-full h-full"
+                  className="w-full h-full relative"
                 >
                   <Image
                     src={item.image}

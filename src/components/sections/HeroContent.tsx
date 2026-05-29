@@ -44,7 +44,7 @@ const HeroContent = () => {
           {/* Main Headline Column */}
           <div className="col-span-12 lg:col-span-8">
             <h1 className="text-[#000000] font-[900] leading-[0.85] tracking-[-0.05em] uppercase m-0 p-0 text-[clamp(40px,8vw,90px)]">
-              <SplitText>FITNESS STUDIO.</SplitText>
+              <SplitText>TREWE FIT.</SplitText>
             </h1>
             <h1 className="text-[#E4480B] font-[900] leading-[0.85] tracking-[-0.05em] uppercase m-0 p-0 text-[clamp(40px,8vw,90px)]">
               <SplitText>HEALTH CLUB</SplitText>

@@ -11,13 +11,13 @@ import Footer from "@/components/sections/Footer";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "FITNESS STUDIO | Home",
-  description: "Welcome to FITNESS STUDIO Koorachundu - Your premier fitness destination in Kerala. Modern equipment, expert trainers, and personalized fitness programs. Start your fitness journey today!",
-  keywords: "gym Koorachundu, fitness center Kerala, personal training, group classes, strength training, cardio equipment",
+  title: "Trewe Fit | Home",
+  description: "Welcome to Trewe Fit Gym & Yoga Studio - Premier fitness center in Balussery, Kozhikode, Kerala. 4.9★ rating (45 reviews). State-of-the-art equipment, expert trainers, yoga classes, and personalized fitness programs. Open until 11 pm daily!",
+  keywords: "gym Balussery, fitness center Kozhikode, yoga studio Kerala, personal training, group classes, strength training, cardio equipment, Trewe Fit",
   openGraph: {
-    title: "FITNESS STUDIO Koorachundu | Gym ",
-    description: "Transform your fitness journey at FITNESS STUDIO Koorachundu. Professional trainers, modern facilities, flexible membership plans.",
-    url: "https://fitnessstudiokoorachundu.com",
+    title: "Trewe Fit | Gym & Yoga Studio",
+    description: "Transform your fitness journey at Trewe Fit. 4.9⭐ rated gym in Balussery. Professional trainers, modern facilities, yoga classes, flexible membership plans.",
+    url: "https://trewefitgym.com",
   }
 };
 

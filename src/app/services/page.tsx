@@ -4,13 +4,13 @@ import Footer from "@/components/sections/Footer";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "FITNESS STUDIO | Services",
-  description: "Explore our fitness services and classes at FITNESS STUDIO Koorachundu. Personal training, group classes, strength training, cardio workouts, yoga, and specialized fitness programs for all levels.",
-  keywords: "gym classes Kerala, personal training Koorachundu, group fitness, strength training, cardio classes, yoga Kerala, fitness programs",
+  title: "Trewe Fit | Services",
+  description: "Explore our fitness services at Trewe Fit Gym & Yoga Studio. Personal training, group classes, strength training, cardio workouts, yoga classes, and specialized fitness programs. Expert trainers in Balussery.",
+  keywords: "gym classes Balussery, personal training Kozhikode, group fitness, strength training, cardio classes, yoga Kerala, fitness programs",
   openGraph: {
-    title: "Fitness Services & Classes | FITNESS STUDIO Koorachundu",
-    description: "Professional fitness services and diverse class offerings at FITNESS STUDIO Koorachundu. Expert trainers, modern equipment.",
-    url: "https://fitnessstudiokoorachundu.com/services",
+    title: "Fitness Services & Classes | Trewe Fit Gym & Yoga Studio",
+    description: "Professional fitness services and diverse class offerings at Trewe Fit. Expert trainers, modern equipment.",
+    url: "https://trewefitgym.com/services",
   }
 };
 

@@ -17,7 +17,7 @@ export default function Navbar() {
       <nav className="fixed top-0 left-0 w-full h-20 bg-white shadow-md border-b-2 border-[#E4480B] z-50 flex items-center justify-between px-6 md:px-12">
         {/* Logo */}
         <div className="text-xl font-black tracking-wide">
-          FITNESS STUDIO<span className="text-[#E4480B]">.</span>
+          Trewe Fit<span className="text-[#E4480B]">.</span>
         </div>
 
         {/* Desktop Links */}
@@ -43,7 +43,7 @@ export default function Navbar() {
 
           {/* Join Button Desktop */}
           <a
-            href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}?text=Hello!%20I'm%20interested%20in%20joining%20FITNESS%20STUDIO%20Koorachundu.`}
+            href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}?text=Hello!%20I'm%20interested%20in%20joining%20Trewe%20Fit%20Gym%20%26%20Yoga%20Studio.%20Can%20you%20provide%20membership%20details?`}
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-2 bg-[#E4480B] text-white font-bold shadow hover:scale-105 transition-transform duration-300"
@@ -117,7 +117,7 @@ export default function Navbar() {
 
             {/* Join Button Mobile */}
             <a
-              href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}?text=Hello!%20I'm%20interested%20in%20joining%20FITNESS%20STUDIO%20Koorachundu.`}
+              href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}?text=Hello!%20I'm%20interested%20in%20joining%20Trewe%20Fit%20Gym%20%26%20Yoga%20Studio.%20Can%20you%20provide%20more%20details?`}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-4 px-8 py-3 bg-[#E4480B] text-white text-base font-bold shadow hover:scale-105 transition-transform duration-300"

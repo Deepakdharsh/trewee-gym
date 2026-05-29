@@ -10,10 +10,10 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row justify-between items-start mb-16 sm:mb-20 md:mb-[80px] gap-y-10 md:gap-y-12">
           <div className="max-w-[400px]">
             <h2 className="text-[20px] sm:text-[22px] md:text-[24px] font-[800] leading-[1] tracking-tight text-primary mb-4 sm:mb-6">
-              FITNESS STUDIO.
+              TREWE FIT.
             </h2>
-            <p className="text-[14px] sm:text-[15px] md:text-[16px] leading-[1.6] text-foreground font-normal max-w-[320px]">
-              More than a gym — a community built on strength, discipline, and consistent progress toward your goals.
+              <p className="text-[14px] sm:text-[15px] md:text-[16px] leading-[1.6] text-foreground font-normal max-w-[320px]">
+              More than a gym — a community at Trewe Fit built on strength, discipline, and consistent progress toward your goals.
             </p>
           </div>
 
@@ -37,7 +37,7 @@ const Footer = () => {
               </span>
               <ul className="flex flex-col gap-3 sm:gap-4">
                 <li><a href={`tel:+${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}`} className="text-[13px] sm:text-[14px] font-[600] uppercase tracking-wider hover:text-primary transition-colors">{process.env.NEXT_PUBLIC_CONTACT_PHONE}</a></li>
-                <li><a href="mailto:info@fitnessstudio.com" className="text-[13px] sm:text-[14px] font-[600] uppercase tracking-wider hover:text-primary transition-colors break-all">info@fitnessstudio.com</a></li>
+                <li><a href="mailto:contact@trewefitgym.com" className="text-[13px] sm:text-[14px] font-[600] uppercase tracking-wider hover:text-primary transition-colors break-all">contact@trewefitgym.com</a></li>
                 <li className="flex gap-3 sm:gap-4 mt-2">
                   <a href="#" className="hover:text-primary transition-colors"><Facebook size={18} /></a>
                   <a href="#" className="hover:text-primary transition-colors"><Instagram size={18} /></a>
@@ -52,9 +52,9 @@ const Footer = () => {
                 Location
               </span>
               <p className="text-[13px] sm:text-[14px] font-[600] uppercase leading-[1.5] tracking-tight">
-                Balussery Rd,<br />
-                Koorachunde,<br />
-                Kerala
+                Nanaminda 14,<br />
+                Valavu, Balussery,<br />
+                Kozhikode, Kerala 673613
               </p>
             </div>
           </div>
@@ -63,7 +63,7 @@ const Footer = () => {
         {/* Bottom Section: Copyright and Credits */}
         <div className="pt-6 sm:pt-8 md:pt-10 border-t border-black/10 flex flex-col md:flex-row justify-center items-center gap-3 sm:gap-4">
           <p className="text-[10px] sm:text-[11px] md:text-[12px] text-[#757575] uppercase tracking-widest font-[600] text-center">
-            © {new Date().getFullYear()} FITNESS STUDIO. ALL RIGHTS RESERVED.
+            © {new Date().getFullYear()} TREWE FIT GYM & YOGA STUDIO. ALL RIGHTS RESERVED.
           </p>
           {/* <div className="flex gap-8">
             <a href="#" className="text-[12px] text-[#757575] font-[600] uppercase tracking-widest hover:text-black transition-colors">Privacy Policy</a>

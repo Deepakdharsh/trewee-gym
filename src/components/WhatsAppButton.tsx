@@ -9,7 +9,7 @@ const WhatsAppButton: React.FC = () => {
 
     // WhatsApp phone number (remove spaces and special chars for the link)
     const phoneNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""; // From .env
-    const message = encodeURIComponent("Hello! I'm interested in joining FITNESS STUDIO Koorachundu. Can you provide more information?");
+    const message = encodeURIComponent("Hello! I'm interested in joining Trewe Fit Gym & Yoga Studio. Can you provide more information about memberships and classes?");
     const whatsappLink = `https://wa.me/${phoneNumber}?text=${message}`;
 
     const quickMessages = [
@@ -51,8 +51,8 @@ const WhatsAppButton: React.FC = () => {
                                             <MessageCircle size={20} className="text-[#25D366]" />
                                         </div>
                                         <div>
-                                            <h3 className="font-bold text-sm">FITNESS STUDIO</h3>
-                                            <p className="text-xs opacity-90">Typically replies instantly</p>
+                                            <h3 className="font-bold text-sm">Trewe Fit Gym</h3>
+                                            <p className="text-xs opacity-90">4.9★ - Typically replies instantly</p>
                                         </div>
                                     </div>
                                     <button

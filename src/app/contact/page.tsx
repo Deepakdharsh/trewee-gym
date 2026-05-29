@@ -6,13 +6,13 @@ import type { Metadata } from "next";
 const contactPhone = process.env.NEXT_PUBLIC_CONTACT_PHONE || "";
 
 export const metadata: Metadata = {
-    title: "FITNESS STUDIO | Contact-us",
-    description: `Get in touch with FITNESS STUDIO Koorachundu. Visit us at Balussery Rd, Koorachunde, Kanthalad, Kerala 673527. Call ${contactPhone} or WhatsApp us for membership inquiries and gym information.`,
-    keywords: "contact gym Koorachundu, gym location Kerala, fitness studio address, Balussery gym contact, Kanthalad gym phone number",
+    title: "Trewe Fit | Contact Us",
+    description: `Get in touch with Trewe Fit Gym & Yoga Studio. Visit us at Nanaminda 14 - Valavu, Balussery, Kozhikode, Kerala 673613. Call ${contactPhone} or WhatsApp for memberships and fitness inquiries. Open 6am-11pm!`,
+    keywords: "contact Trewe Fit, gym location Kozhikode, fitness studio Balussery, gym address, yoga studio contact",
     openGraph: {
-        title: "Contact FITNESS STUDIO Koorachundu | Get in Touch",
-        description: `Visit FITNESS STUDIO Koorachundu at Balussery Rd, Kanthalad or call ${contactPhone}. We're here to help with your fitness journey.`,
-        url: "https://fitnessstudiokoorachundu.com/contact",
+        title: "Contact Trewe Fit Gym & Yoga Studio | Balussery",
+        description: `Visit Trewe Fit at Nanaminda 14, Balussery, Kozhikode. Call ${contactPhone}. We're here to help with your fitness journey. 4.9 stars (45 reviews).`,
+        url: "https://trewefitgym.com/contact",
     }
 };
 

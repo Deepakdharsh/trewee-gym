@@ -10,27 +10,27 @@ import Script from "next/script";
 const contactPhone = process.env.NEXT_PUBLIC_CONTACT_PHONE || "";
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://fitnessstudiokoorachundu.com'),
+  metadataBase: new URL('https://trewefitgym.com'),
   title: {
-    default: "FITNESS STUDIO Koorachundu | Gym ",
-    template: "%s | FITNESS STUDIO Koorachundu"
+    default: "Trewe Fit | Gym & Yoga Studio",
+    template: "%s | Trewe Fit"
   },
-  description: `Join FITNESS STUDIO Koorachundu - Premier gym in Kerala offering state-of-the-art equipment, personal training, group classes, and expert fitness guidance. Located in Balussery Rd, Kanthalad. Call ${contactPhone}`,
+  description: `Join Trewe Fit Gym & Yoga Studio - Premier fitness center in Balussery, Kozhikode. 4.9★ (45 reviews). State-of-the-art equipment, expert trainers, yoga classes, personal training. Open 6am-11pm. Call ${contactPhone}`,
   keywords: [
-    "gym in Koorachundu",
-    "fitness center Kerala",
-    "Balussery gym",
-    "Kanthalad fitness studio",
+    "gym Balussery",
+    "fitness center Kozhikode",
+    "yoga studio Balussery",
     "personal training Kerala",
     "gym near me",
     "fitness classes Kozhikode",
     "weight training Calicut",
     "gym membership Kerala",
-    "best gym in Kerala"
+    "Trewe Fit Gym",
+    "best gym Kozhikode"
   ],
-  authors: [{ name: "FITNESS STUDIO Koorachundu" }],
-  creator: "FITNESS STUDIO Koorachundu",
-  publisher: "FITNESS STUDIO Koorachundu",
+  authors: [{ name: "Trewe Fit" }],
+  creator: "Trewe Fit",
+  publisher: "Trewe Fit",
   formatDetection: {
     email: false,
     address: false,
@@ -39,23 +39,23 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://fitnessstudiokoorachundu.com",
-    siteName: "FITNESS STUDIO Koorachundu",
-    title: "FITNESS STUDIO Koorachundu | Gym ",
-    description: "Premier fitness center in Koorachundu offering professional training, modern equipment, and personalized fitness programs. Join us today!",
+    url: "https://trewefitgym.com",
+    siteName: "Trewe Fit Gym & Yoga Studio",
+    title: "Trewe Fit | Gym & Yoga Studio - Balussery",
+    description: "Premium fitness center in Balussery with 4.9★ rating (45 reviews). Expert trainers, yoga classes, modern equipment, personal training. Open 6am-11pm daily!",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "FITNESS STUDIO Koorachundu - Gym "
+        alt: "Trewe Fit - Gym "
       }
     ]
   },
   twitter: {
     card: "summary_large_image",
-    title: "FITNESS STUDIO Koorachundu | Gym ",
-    description: "Premier fitness center in Koorachundu offering professional training and modern equipment.",
+    title: "Trewe Fit | Gym & Yoga Studio",
+    description: "Trewe Fit - 4.9★ rated gym in Balussery. Expert trainers, yoga, fitness classes. Open 6am-11pm. Join now!",
     images: ["/twitter-image.jpg"],
   },
   robots: {
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
     google: 'your-google-verification-code',
   },
   alternates: {
-    canonical: 'https://fitnessstudiokoorachundu.com',
+    canonical: 'https://trewefitgym.com',
   },
 };
 

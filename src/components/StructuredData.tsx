@@ -1,25 +1,27 @@
 import Script from 'next/script';
 
 export default function StructuredData() {
+    const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "919999999999";
+    
     const structuredData = {
         "@context": "https://schema.org",
         "@type": "GymAndFitnessCenter",
-        "@id": "https://fitnessstudiokoorachundu.com",
-        "name": "FITNESS STUDIO Koorachundu",
-        "alternateName": "FITNESS STUDIO / GYM",
-        "description": "Premier fitness center in Koorachundu, Kerala offering state-of-the-art equipment, personal training, group classes, and expert fitness guidance.",
-        "image": "https://fitnessstudiokoorachundu.com/og-image.jpg",
-        "logo": "https://fitnessstudiokoorachundu.com/logo.png",
-        "url": "https://fitnessstudiokoorachundu.com",
-        "telephone": `+${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || ""}`,
-        "email": "info@fitnessstudio.com",
+        "@id": "https://trewefitgym.com",
+        "name": "Trewe Fit Gym & Yoga Studio",
+        "alternateName": "Trewe Fit",
+        "description": "Premium fitness center and yoga studio in Balussery, Kozhikode, Kerala. 4.9★ rating (45 reviews). State-of-the-art equipment, personal training, yoga classes, group fitness programs, and expert guidance.",
+        "image": "https://trewefitgym.com/og-image.jpg",
+        "logo": "https://trewefitgym.com/logo.png",
+        "url": "https://trewefitgym.com",
+        "telephone": `+${whatsappNumber}`,
+        "email": "contact@trewefitgym.com",
         "priceRange": "₹₹",
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Balussery Rd, Koorachunde",
-            "addressLocality": "Kanthalad",
-            "addressRegion": "Kerala",
-            "postalCode": "673527",
+            "streetAddress": "Nanaminda 14 - Valavu",
+            "addressLocality": "Balussery",
+            "addressRegion": "Kozhikode",
+            "postalCode": "673613",
             "addressCountry": "IN"
         },
         "geo": {
@@ -36,21 +38,17 @@ export default function StructuredData() {
                     "Wednesday",
                     "Thursday",
                     "Friday",
-                    "Saturday"
+                    "Saturday",
+                    "Sunday"
                 ],
                 "opens": "06:00",
-                "closes": "22:00"
-            },
-            {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "Sunday",
-                "opens": "07:00",
-                "closes": "14:00"
+                "closes": "23:00"
             }
         ],
         "sameAs": [
-            "https://www.facebook.com/fitnessstudiokoorachundu",
-            "https://www.instagram.com/fitnessstudiokoorachundu"
+            "https://www.facebook.com/trewefitgym",
+            "https://www.instagram.com/trewefitgym",
+            "https://www.google.com/maps/place/Trewe+Fit+Gym"
         ],
         "amenityFeature": [
             {

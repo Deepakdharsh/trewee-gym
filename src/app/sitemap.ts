@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = 'https://fitnessstudiokoorachundu.com';
+    const baseUrl = 'https://trewefitgym.com';
 
     return [
         {

@@ -7,6 +7,6 @@ export default function robots() {
                 disallow: ['/api/', '/admin/'],
             },
         ],
-        sitemap: 'https://fitnessstudiokoorachundu.com/sitemap.xml',
+        sitemap: 'https://trewefitgym.com/sitemap.xml',
     };
 }

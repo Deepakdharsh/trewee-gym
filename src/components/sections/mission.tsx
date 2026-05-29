@@ -63,7 +63,7 @@ const MissionSection: React.FC = () => {
                 Philosophy
               </span>
               <p className="text-[18px] sm:text-[20px] md:text-[24px] lg:text-[26px] leading-[1.3] text-black font-bold tracking-tight mb-8 sm:mb-10">
-                At Fitness Studio, our mission is simple:<br />
+                At Trewe Fit Gym & Yoga Studio, our mission is simple:<br />
                 to help people build stronger bodies, healthier minds, and more confident lives.
               </p>
               <p className="text-[14px] sm:text-[15px] md:text-[16px] leading-[1.7] text-black/60 font-medium mb-10 sm:mb-12">

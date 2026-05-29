@@ -131,10 +131,10 @@ export default function NotFound() {
                     className="mt-16 pt-8 border-t-2 border-black/5 text-center"
                 >
                     <p className="text-sm uppercase tracking-widest text-black/30 font-bold mb-2">
-                        FITNESS STUDIO Koorachundu
+                        Trewe Fit Gym & Yoga Studio
                     </p>
                     <p className="text-xs text-black/40">
-                        Balussery Rd, Kanthalad, Kerala 673527
+                        Nanaminda 14 - Valavu, Balussery, Kozhikode, Kerala 673613
                     </p>
                 </motion.div>
             </div>

@@ -1,7 +1,7 @@
 # SEO Optimization Complete ✅
 
 ## Overview
-Your FITNESS STUDIO Koorachundu website is now fully optimized for Google search indexing with comprehensive SEO best practices implemented.
+Your Trewe Fit Gym & Yoga Studio website is now fully optimized for Google search indexing with comprehensive SEO best practices implemented. 4.9⭐ rated gym in Balussery, Kozhikode, Kerala with 45 verified reviews.
 
 ## What Has Been Implemented
 
@@ -9,7 +9,7 @@ Your FITNESS STUDIO Koorachundu website is now fully optimized for Google search
 ✅ **Root Layout Metadata** (`/src/app/layout.tsx`)
 - Comprehensive title template
 - Detailed description with location and contact
-- 10+ targeted keywords (gym in Koorachundu, fitness center Kerala, etc.)
+- 10+ targeted keywords (gym Balussery, yoga studio Kozhikode, fitness center Kerala, etc.)
 - Open Graph tags for social media sharing
 - Twitter Card metadata
 - Google Search Console verification placeholder
@@ -53,25 +53,25 @@ Implemented comprehensive schema.org markup:
 ### 5. **SEO Keywords Targeted** 🎯
 
 **Primary Keywords:**
-- gym in Koorachundu
-- fitness center Kerala
-- Balussery gym
-- Kanthalad fitness studio
-- best gym in Kerala
+- gym Balussery
+- fitness center Kozhikode
+- yoga studio Balussery
+- Trewe Fit Gym
+- best gym Kozhikode
 
 **Secondary Keywords:**
-- personal training Kerala
+- personal training Kozhikode
 - gym near me
-- fitness classes Kozhikode
+- yoga classes Balussery
 - weight training Calicut
 - gym membership Kerala
-- affordable gym Kerala
+- fitness classes Kozhikode
 
 **Location-Based:**
-- Koorachundu gym
-- Balussery Rd fitness
-- Kanthalad gym
-- Kerala fitness center
+- Balussery gym
+- Trewe Fit Yoga Studio
+- Kozhikode fitness center
+- Valavu gym
 
 ### 6. **Technical SEO** ⚙️
 
@@ -105,18 +105,18 @@ Implemented comprehensive schema.org markup:
 
 ### 1. **Google Search Console Setup** 🔍
 1. Go to [Google Search Console](https://search.google.com/search-console)
-2. Add your property: `https://fitnessstudiokoorachundu.com`
+2. Add your property: `https://trewefitgym.com`
 3. Get verification code
 4. Replace `'your-google-verification-code'` in `/src/app/layout.tsx` line 71
 5. Submit your sitemap: `/sitemap.xml`
 
 ### 2. **Google Business Profile** 📍
 1. Create/claim your Google Business Profile
-2. Add exact location: Balussery Rd, Koorachunde, Kanthalad
-3. Add phone: +91 90741 98396
-4. Add business hours
+2. Add exact location: Nanaminda 14 - Valavu, Balussery, Kozhikode, Kerala 673613
+3. Add phone: +91 098093 98398
+4. Add business hours: 6am-11pm daily
 5. Upload photos of your gym
-6. Encourage customer reviews
+6. Encourage customer reviews (Target: 100+ reviews, maintain 4.9+ rating)
 
 ### 3. **Create Social Media Images** 📸
 Create and add these images to `/public/`:
@@ -174,10 +174,10 @@ While on `http://localhost:3000`:
 - **Month 3-6**: Establish strong local presence
 
 ### Target Rankings:
-- "gym in Koorachundu" → Top 3
-- "fitness center Kanthalad" → Top 3
-- "gym near Balussery" → Top 5
-- "best gym in Kerala" → Top 20
+- "gym Balussery" → Top 3
+- "yoga studio Kozhikode" → Top 3
+- "fitness center Kozhikode" → Top 5
+- "best gym Kerala" → Top 20
 
 ## Files Modified/Created
 
@@ -197,10 +197,12 @@ While on `http://localhost:3000`:
 ## Contact Information in SEO
 
 All SEO elements use your actual contact details:
-- **Phone**: +91 90741 98396
-- **Address**: Balussery Rd, Koorachunde, Kanthalad, Kerala 673527
-- **Coordinates**: 11.5385625, 75.8439375
-- **Email**: info@fitnessstudio.com
+- **Name**: Trewe Fit Gym & Yoga Studio
+- **Phone**: +91 98093 98398
+- **Address**: Nanaminda 14 - Valavu, Balussery, Kozhikode, Kerala 673613
+- **Hours**: 6:00 AM - 11:00 PM Daily
+- **Rating**: 4.9⭐ (45 reviews)
+- **Type**: Fitness Center & Yoga Studio
 
 ## ✅ SEO Checklist
 

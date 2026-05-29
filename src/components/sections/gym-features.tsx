@@ -61,7 +61,7 @@ const GymFeatures = () => {
                 <motion.div
                   whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.8 }}
-                  className="w-full h-full"
+                  className="w-full h-full relative"
                 >
                   <Image
                     src={feature.image}

@@ -18,7 +18,7 @@ const Navigation = () => {
         <div className="flex-shrink-0">
           <Link
             href="/"
-            className="text-[14px] font-[800] tracking-tighter text-[#d93e0b] leading-tight uppercase"
+            className="text-[36px] font-[800] tracking-tighter text-[#d93e0b] leading-tight uppercase"
           >
             ASCEND / <br className="md:hidden" />
             <span className="md:ml-1">CLIMBING GYM</span>
